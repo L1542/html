@@ -1,0 +1,23 @@
+        h1{
+            color:white;
+            text-align: center;
+            background-color: lightblue;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        body{
+            background-color: aquamarine;
+        }
+        p{
+            font-family: verdana;
+            font-size: 20px;
+        }
+
+        .danger{
+            color: red;
+            font-size: 2rem;
+        }
+
+        #home{
+            font-family: 'Courier New';
+            color: brown;
+        }
